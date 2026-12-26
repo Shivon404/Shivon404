@@ -1,6 +1,6 @@
 <!-- Animated Header Banner (Customize the lines= text!) --> <div align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Your+Name+%F0%9F%91%8B;Full-Stack+Developer+%26+Tech+Enthusiast;Always+learning+something+new!" alt="Typing SVG" /> </div>
 
-<p align="center"> <a href="https://github.com/YOUR_USERNAME"> <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </a> </p>
+<p align="center"> <a href="https://github.com/Shivon404"> <img src="https://komarev.com/ghpvc/?username=Shivon404&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </a> </p>
 
 👨‍💻 About Me
 
